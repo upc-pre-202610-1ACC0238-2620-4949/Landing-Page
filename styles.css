@@ -11,8 +11,9 @@
 /* Seccion de videos (AV2) */
 .videos{background:#fff}
 .videos-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;max-width:60rem;margin:0 auto}
+.video-card video{display:block;background:#0b2545;object-fit:cover}
 .video-card h3{margin:1rem 0 .3rem;color:var(--ink)}
 .video-card p{color:var(--muted);margin:0}
-.video-placeholder,.video-card iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:1rem}
+.video-placeholder,.video-card iframe,.video-card video{width:100%;aspect-ratio:16/9;border:0;border-radius:1rem}
 .video-placeholder{display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#fff;font-size:2.5rem}
 @media(max-width:600px){.videos-grid{grid-template-columns:1fr}}
